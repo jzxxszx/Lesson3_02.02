@@ -20,6 +20,5 @@ public class Task2 {
         System.out.println("В 11:00 - "+animals.get(0));
         System.out.println("В 12:00 - "+animals.get(2));
         System.out.println("В 13:00 - "+animals.get(3));
-
     }
 }
